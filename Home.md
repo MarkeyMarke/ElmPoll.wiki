@@ -7,3 +7,8 @@ Mark Casapao / Week 1
 * Comments: The BitBucket repo isn't working because John Lau's repo has exceeded its share user limit. We're going to remake the repo on GitHub during Monday. 
 * Total hours this week: 5 hours
 * Total hours on project: 5 hours
+
+Howard Wang / Week 1
+* 4/11/18 6:30pm-9:30pm: Installed Elm and created a simple Hello World program
+* Total hours this week: 2 hours
+* Total hours on project: 1 hour

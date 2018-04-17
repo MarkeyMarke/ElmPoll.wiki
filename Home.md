@@ -1,4 +1,5 @@
 Welcome to the CS152ElmProject wiki!
+======
 Mark Casapao / Week 1
 ======
 4/11/18 6:30pm-9:30pm: Installed Elm (lots of troubleshooting was done) and then created a HelloWorld program with group.

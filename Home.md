@@ -18,3 +18,10 @@ John Lau / Week 1
 * 4/15/18 2130-2230 : Learning programming language
 * Total hours this week: 2 hours
 * Total hours on project: 2 hours
+
+Mark Casapao / Week 2
+
+* 4/20/18 1930-2330: Created the preliminary Elm application with the group via Discord voice, also read some more about the API and read the official guide.
+* Comments: The prelim is fully functional, but we need to still implement the answerer's POV, not just the questioner. I will also look into making the HTML actually look nice, because it looks ugly right now.
+* Total hours this week: 4 hours
+* Total hours on project: 9 hours

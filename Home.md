@@ -45,3 +45,11 @@ John Lau / Week 2
 * Comments: The prompt for asking a question and setting questioner's answer is working on a basic level. Need to implement button so that the answer can answer the question.
 * Total hours this week: 4 hours
 * Total hours on project: 6 hours
+
+Howard Wang / Week 2
+
+* 4/20/2018 2130-2330: Worked with team to create a basic functioning MVC program with textfields and radio buttons.
+* 4/21/2018 1900-2000: Learned more about Elm's syntax.
+* Comments: The program functions very basically from the questioners POV. The next step is to create the answerer's POV.
+* Total hours this week: 3 hours
+* Total hours on project: 5 hours

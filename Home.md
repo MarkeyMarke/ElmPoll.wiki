@@ -19,9 +19,21 @@ John Lau / Week 1
 * Total hours this week: 2 hours
 * Total hours on project: 2 hours
 
+Kevin Prakash / Week 1
+* 11/4/2018 1830-2130: Got Elm and Brackets (the editor I'm using) working after a great deal of trouble, then worked on figuring out how to create and build a simple program.
+* Total hours this week: 3 hours
+* Total hours on project: 3 hours
+
 Mark Casapao / Week 2
 
 * 4/20/18 1930-2330: Created the preliminary Elm application with the group via Discord voice, also read some more about the API and read the official guide.
 * Comments: The prelim is fully functional, but we need to still implement the answerer's POV, not just the questioner. I will also look into making the HTML actually look nice, because it looks ugly right now.
 * Total hours this week: 4 hours
 * Total hours on project: 9 hours
+
+Kevin Prakash / Week 2
+
+* 20/4/2018 1930-2330: Created a baseline for the project with the other members, as well as looking more into Elm's API.
+* Comments: The baseline for the questioner is working on a very basic level (You can input a question and 4 answers as well as select which answer is correct). The next step will be to save it to a server and retrieve it for people to answer.
+* Total hours this week: 4 hours
+* Total hours on project: 7 hours

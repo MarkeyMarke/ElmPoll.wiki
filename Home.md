@@ -20,7 +20,7 @@ John Lau / Week 1
 * Total hours on project: 2 hours
 
 Kevin Prakash / Week 1
-* 11/4/2018 1830-2130: Got Elm and Brackets (the editor I'm using) working after a great deal of trouble, then worked on figuring out how to create and build a simple program.
+* 4/11/2018 1830-2130: Got Elm and Brackets (the editor I'm using) working after a great deal of trouble, then worked on figuring out how to create and build a simple program.
 * Total hours this week: 3 hours
 * Total hours on project: 3 hours
 
@@ -33,7 +33,15 @@ Mark Casapao / Week 2
 
 Kevin Prakash / Week 2
 
-* 20/4/2018 1930-2330: Created a baseline for the project with the other members, as well as looking more into Elm's API.
+* 4/20/2018 1930-2330: Created a baseline for the project with the other members, as well as looking more into Elm's API.
 * Comments: The baseline for the questioner is working on a very basic level (You can input a question and 4 answers as well as select which answer is correct). The next step will be to save it to a server and retrieve it for people to answer.
 * Total hours this week: 4 hours
 * Total hours on project: 7 hours
+
+John Lau / Week 2
+
+* 4/20/2018 2130-2330: Created a basic outline for the project with group, looked into more ELM examples.
+* 4/22/2018 2130-2330: Read more on ELM. Read on Buttons to see how to go to another html page.
+* Comments: The prompt for asking a question and setting questioner's answer is working on a basic level. Need to implement button so that the answer can answer the question.
+* Total hours this week: 4 hours
+* Total hours on project: 6 hours

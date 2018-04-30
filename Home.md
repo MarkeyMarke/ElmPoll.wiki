@@ -23,7 +23,7 @@ Kevin Prakash / Week 1
 * 4/11/2018 1830-2130: Got Elm and Brackets (the editor I'm using) working after a great deal of trouble, then worked on figuring out how to create and build a simple program.
 * Total hours this week: 3 hours
 * Total hours on project: 3 hours
-======
+
 Mark Casapao / Week 2
 
 * 4/20/18 1930-2330: Created the preliminary Elm application with the group via Discord voice, also read some more about the API and read the official guide.
@@ -53,7 +53,7 @@ Howard Wang / Week 2
 * Comments: The program functions very basically from the questioners POV. The next step is to create the answerer's POV.
 * Total hours this week: 3 hours
 * Total hours on project: 5 hours
-======
+
 Mark Casapao / Week 3
 
 * 4/28/18 1700-1930: Wrote out comments for readability and also revamped some of the functions. I mostly cleared off redundancies. I also formatted the code so it's slightly easier to read.

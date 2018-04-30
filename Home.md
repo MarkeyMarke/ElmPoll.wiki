@@ -79,3 +79,10 @@ Howard Wang / Week 3
 * Comments: The program is functional from a very basic standpoint. It has the features that allow the user to create a question and its options, including the correct answer, and allows answerers to choose which option they think is correct.
 * Total hours this week: 3 hours
 * Total hours on project: 8 hours
+
+Kevin Prakash / Week 3
+* 4/28/18 2000-2200: Worked with the other guys over discord to set up the answering and results PoV
+* 4/29/18 2200-2300: Brief meeting to discuss how to fix an issue with the radio buttons as well as our roles for the presentation
+* Comments: Radio buttons are being a pain, since they are always set even when they shouldn't be. Have yet to find a suitable fix, but we made a workaround for now. Overall, the project is coming along fairly well and we seem to have utilized the MVC format appropriately, so that's good.
+* Total hours this week: 3 hours
+* Total hours on project: 10 hours

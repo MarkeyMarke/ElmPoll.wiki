@@ -54,7 +54,7 @@ Howard Wang / Week 2
 * Total hours this week: 3 hours
 * Total hours on project: 5 hours
 
-Mark Casapao / Week 2
+Mark Casapao / Week 3
 
 * 4/28/18 1700-1930: Wrote out comments for readability and also revamped some of the functions. I mostly cleared off redundancies. I also formatted the code so it's slightly easier to read.
 * 4/28/18 2000-2200: Worked with the team via Discord and got the program to work in the context of only client-side interactions.

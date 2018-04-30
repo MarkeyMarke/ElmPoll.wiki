@@ -63,3 +63,11 @@ Mark Casapao / Week 3
 * Comments: The radio buttons are really weird, we're not quite sure how to make it "refresh" the page such that none of the buttons are selected again. We settled with a duct-tape fix where we just had the radio buttons automatically have a choice by default and getting the model to be consistent with it. Also, it looks like May 9 is approaching soon and it's very likely we won't be able to pick up how Elm works with servers/databases. I'll talk to Horstmann about what our options are.
 * Total hours this week: 6 hours
 * Total hours on project: 15 hours
+
+John Lau / Week 2
+
+* 4/28/2018 2000-2200: Worked with group and made the answerer's point of view, also added voting for the result.
+* 4/29/2018 2200-2300: Went over small bugs and what to present on Monday.
+* Comments: Bug with radio buttons, it would select the one below
+* Total hours this week: 3 hours
+* Total hours on project: 9 hours

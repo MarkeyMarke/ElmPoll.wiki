@@ -64,7 +64,7 @@ Mark Casapao / Week 3
 * Total hours this week: 6 hours
 * Total hours on project: 15 hours
 
-John Lau / Week 2
+John Lau / Week 3
 
 * 4/28/2018 2000-2200: Worked with group and made the answerer's point of view, also added voting for the result.
 * 4/29/2018 2200-2300: Went over small bugs and what to present on Monday.

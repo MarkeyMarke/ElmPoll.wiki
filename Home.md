@@ -71,3 +71,11 @@ John Lau / Week 3
 * Comments: Bug with radio buttons, it would select the one below
 * Total hours this week: 3 hours
 * Total hours on project: 9 hours
+
+Howard Wang / Week 3
+
+* 4/28/2018 2000-2200: Worked with team to create the POV for the answerer as well as the results stage showing the number of votes per option and overall correct answer. 
+* 4/29/2018 2200-2300: Worked around the radio button bug and prepared for presentation on Monday.
+* Comments: The program is functional from a very basic standpoint. It has the features that allow the user to create a question and its options, including the correct answer, and allows answerers to choose which option they think is correct.
+* Total hours this week: 3 hours
+* Total hours on project: 8 hours

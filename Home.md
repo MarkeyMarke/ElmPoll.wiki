@@ -96,3 +96,14 @@ Howard Wang / Week 4
 * Comments: It was pretty hard to incorporate Firebase within Elm based off of limited examples and the fact that our Elm version was downgraded to v0.16 made it even harder. However, we'be managed to get it connected to a database and actually created an application that can send and retrieve information from our firebase account.
 * Total hours this week: 26 hours
 * Total hours on project: 34 hours
+
+John Lau / Week 4
+* 5/1/18 2200-2300: Meeting to discuss implementation of Firebase within Elm, Worked on presentation slides.
+* 5/2/18 2200-2300: Worked on presentation slides.
+* 5/3/18 2200-2300: Researched ways to implement Firebase within Elm v16, Worked on presenation slides.
+* 5/4/18 0100-0200, 2100-2359: Help group in Implementing Questioner's point of view.
+* 5/5/18 0000-0400, 2000-2359: help group attempt to implement Answerer's point of view 
+* 5/6/18 2359-0200, 2100-0000: help group in implementing Answerer's point of view
+* Comments: Slides are in a skeleton structure, need to add our code and style it. ElmFire made it difficult due to it being in 0.16.0
+* Total hours this week: 21 hours
+* Total hours on project: 30 hours

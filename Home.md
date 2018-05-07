@@ -86,3 +86,13 @@ Kevin Prakash / Week 3
 * Comments: Radio buttons are being a pain, since they are always set even when they shouldn't be. Have yet to find a suitable fix, but we made a workaround for now. Overall, the project is coming along fairly well and we seem to have utilized the MVC format appropriately, so that's good.
 * Total hours this week: 3 hours
 * Total hours on project: 10 hours
+
+Howard Wang / Week 4
+* 5/1/18 2200-2300: Meeting to discuss implementation of Firebase within Elm.
+* 5/3/18 2200-2300: Researched ways to implement Firebase within Elm v16.
+* 5/4/18 2100-0800: Implemented Questioner's point of view.
+* 5/5/18 1200-1400, 2000-0400: Attempted to implement Answerer's point of view 
+* 5/6/18 1300-1600, 2100-0000: Implemented Answerer's point of view
+* Comments: It was pretty hard to incorporate Firebase within Elm based off of limited examples and the fact that our Elm version was downgraded to v0.16 made it even harder. However, we'be managed to get it connected to a database and actually created an application that can send and retrieve information from our firebase account.
+* Total hours this week: 26 hours
+* Total hours on project: 34 hours

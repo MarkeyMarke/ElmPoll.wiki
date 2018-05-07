@@ -107,3 +107,13 @@ John Lau / Week 4
 * Comments: Slides are in a skeleton structure, need to add our code and style it. ElmFire made it difficult due to it being in 0.16.0
 * Total hours this week: 21 hours
 * Total hours on project: 30 hours
+
+Kevin Prakash / Week 4
+* 1/5/18 2200-2300: Meeting to discuss implementation of Firebase within Elm, experimenting with Firebase.
+* 3/5/18 2200-2300: Researched ways to implement Firebase within Elm v16.
+* 4/5/18 2000-0000: Worked on implementing Questioner's PoV
+* 5/5/18 1700-2300: Further work on implementing Answerer's PoV 
+* 6/5/18 1700-2200, 2330-30: Finished functionality for all the elm files
+* Comments: All the elm files are finally working, so now we just need to make them look pretty and work on the presentation
+* Total hours this week: 18 hours
+* Total hours on project: 28 hours

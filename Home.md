@@ -87,14 +87,13 @@ Kevin Prakash / Week 3
 * Total hours this week: 3 hours
 * Total hours on project: 10 hours
 
-Mark Casapao / Week 3
+Mark Casapao / Week 4
 * 4/30/18 1500-1630: Looked up how Elm sends HTTP requests to a server, as well as encoding and decoding JSON
 * 5/1/18 1145-1230: Spent time digging into comparisons between Firebase and Play Framework.
 * 5/1/18 1730-2030: Time spent watching videos on setting up Play Framework, and handling a static model while also handling post/get requests.
 * 5/3/18 2200-2300: Play Framework was a lost cause, looked into the Firebase environment as Horstmann suggested. Also began looking into resources for differences from 0.16 to 0.17 to 0.18.
 * 5/5/18 2100-2300: Cleaned up the code for Questions.elm and helped decipher the ElmFire syntax through the examples. I also looked into how Signals and Tasks are processed.
 * 5/6/18 1700-2300: Tried to help come up with strategies to deal with parsing, using the strange main = Signal HTML structure, and why the database resets upon refreshing the browser. Also began cleaning up the slides and setting up workflow so that the commits are a more even spread. I also looked into more resources to get help, such as the official Elm Slack community.
-
 * Comments: Firebase was a real struggle, especially because none of us have worked with Javascript directly, and also because we have a bare minimum understanding of databases. We had to visit Horstmann almost every office hours, and keep him up to date so that he can give us advice on the next step. A lot of help came from our group asking questions in Slack for the Elm community. There were a lot of experts there that explained very tough concepts.
 * Total hours this week: 14 hours
 * Total hours on project: 29 hours
